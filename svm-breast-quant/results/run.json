@@ -1,0 +1,24 @@
+{
+  "python": "3.13.9",
+  "sklearn": "1.7.2",
+  "numpy": "2.3.5",
+  "pandas": "2.3.3",
+  "grid_size": 37,
+  "best_params": {
+    "svc__C": 10,
+    "svc__gamma": 0.01,
+    "svc__kernel": "rbf"
+  },
+  "cv_f1_benign": 0.9844323436002114,
+  "n_support": [
+    25,
+    27
+  ],
+  "source_dtype": "float64",
+  "source_accuracy": 0.9824561403508771,
+  "fp32_matches": 114,
+  "max_fp32_margin_error": 3.213744019070486e-05,
+  "test_n": 114,
+  "candidate": "INT6",
+  "test_pass": false
+}

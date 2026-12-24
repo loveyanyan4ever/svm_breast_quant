@@ -1,0 +1,11 @@
+{
+  "max_acc_drop_pp": 1.0,
+  "max_new_fn": 0,
+  "validation": "five training folds, fixed SVM hyperparameters",
+  "accepted": [
+    "FP16",
+    "INT8",
+    "INT6"
+  ],
+  "candidate": "INT6"
+}
